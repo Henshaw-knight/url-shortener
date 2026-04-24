@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+</head>
+
+<body class="overflow-x-hidden">
+
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-md navbar-light mt-2">
+    <div class="container-xl">
+      <a href="" class="me-4">
+        <img src="./images/logo.svg" alt="Shortly logo">
+      </a>
+
+      <!-- toggle button for mobile nav -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav"
+        aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- navbar links -->
+      <div class="collapse navbar-collapse justify-content-between align-center rounded-3 mt-2 custom-nav-bg"
+        id="main-nav">
+        <ul class="navbar-nav text-center fw-bold">
+          <li class="nav-item">
+            <a class="nav-link custom-text-colour" href="#">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-text-colour" href="#">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-text-colour" href="#">Resources</a>
+          </li>
+        </ul>
+
+        <div class="text-center">
+          <a href="" class="btn d-block d-md-inline mb-2 mb-md-0 custom-text-colour">Login</a>
+          <a href="" class="btn custom-btn-bg rounded-pill text-white custom-font-weight mb-3 mb-md-0">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container-xl my-5">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-md-6 text-center text-md-start order-2 order-md-1">
+        <h1 class="display-3 fw-bold">More than just <br> shorter links</h1>
+        <p class="lead text-muted custom-font-weight description">Build your brand’s recognition and get detailed
+          insights on how your links are performing.</p>
+        <button class="btn custom-btn-bg text-white rounded-pill custom-font-weight">Get Started</button>
+      </div>
+
+      <div class="col-md-6 order-1 order-md-2 mb-5 mb-md-0">
+        <img src="./images/illustration-working.svg" alt="illustration working" class="custom-img">
+      </div>
+    </div>
+  </section>
+
+  <section class="custom-section-bg text-center position-relative custom-margin">
+    <form
+      class="form-width row g-4 rounded-3 justify-content-center align-items-center pt-2 pb-5 rounded-2 shorten-area-img position-absolute custom-section-position px-5">
+      <div class="col-12 col-md-10 pt-1">
+        <input type="text" id="urlInput" class="form-control" placeholder="Shorten a link here...">
+      </div>
+      <div class="col-12 col-md-auto pt-1">
+        <button id="shortenBtn" class="btn custom-btn-bg text-light fw-bold w-100" type="button">Shorten It!</button>
+      </div>
+    </form>
+    <div id="result" class="mt-3 position-absolute custom-result-position">Hello</div>
+    <div class="advanced-stats">
+      <h2 class="fw-bold">Advanced Statistics</h2>
+      <p class="text-muted">Track how your links are performing across the web with our
+        advanced statistics dashboard.
+      </p>
+    </div>
+
+    <div class="row pb-5 align-items-center justify-content-center">
+      <div class="col-8 col-md-4 col-xl-3  first-card">
+        <div class="card border-0 pt-5 pb-3 position-relative rounded-3">
+          <div class="card-body text-start py-3 mx-2">
+            <div class="custom-icon-bg w-25 text-center py-3 rounded-circle position-absolute custom-icon-position">
+              <img src="./images/icon-brand-recognition.svg" alt="brand recognition icon" class="my-1">
+            </div>
+
+            <h4 class="card-title pb-2 fw-bold">Brand Recognition</h4>
+            <p class="card-text text-muted">
+              Boost your brand recognition with each click. Generic links don’t
+              mean a thing. Branded links help instil confidence in your content.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-8 col-md-4 col-xl-3 custom-card-margin-1">
+        <div class="card border-0 pt-5 pb-3 position-relative rounded-3">
+          <div class="card-body text-start py-3 mx-2">
+            <div class="custom-icon-bg w-25 text-center py-3 rounded-circle position-absolute custom-icon-position">
+              <img src="./images/icon-detailed-records.svg" alt="brand recognition icon" class="my-1">
+            </div>
+            <h4 class="card-title pb-2 fw-bold">Detailed Records</h4>
+            <p class="card-text text-muted">
+              Gain insights into who is clicking your links. Knowing when and where
+              people engage with your content helps inform better decisions.
+
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-8 col-md-4 col-xl-3 custom-card-margin-2 third-card">
+        <div class="card border-0 pt-5 pb-3 mb-5 position-relative rounded-3">
+          <div class="card-body text-start py-3 mx-2">
+            <div class="custom-icon-bg w-25 text-center py-3 rounded-circle position-absolute custom-icon-position">
+              <img src="./images/icon-fully-customizable.svg" alt="brand recognition icon" class="my-1">
+            </div>
+            <h4 class="card-title pb-2 fw-bold">Fully Customizable</h4>
+            <p class="card-text text-muted">
+              Improve brand awareness and content discoverability through customizable
+              links, supercharging audience engagement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="text-center boost-area-img">
+    <div class="py-5">
+      <h2 class="fw-bold text-light">Boost your links today</h2>
+      <button class="btn custom-btn-bg custom-font-weight my-2 text-light rounded-pill">Get Started</button>
+    </div>
+  </section>
+
+  <footer class="bg-dark">
+    <div class="footer-container d-flex flex-wrap justify-content-between py-5 px-5">
+      <div>
+        <a href="">
+          <img src="./images/logo.svg" alt="Shortly logo" class="icon">
+        </a>
+      </div>
+      <div class="text-light">
+        <h6 class="">Features</h6>
+        <ul class="list-unstyled">
+          <li><a href="" class="text-decoration-none text-white fw-light">Link Shortening</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Branded Links</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Analytics</a></li>
+        </ul>
+      </div>
+      <div class="text-light">
+        <h6 class="">Resources</h6>
+        <ul class="list-unstyled">
+          <li><a href="" class="text-decoration-none text-white fw-light">Blog</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Developers</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6 class="text-light">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="" class="text-decoration-none text-white fw-light">About</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Our Team</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Careers</a></li>
+          <li><a href="" class="text-decoration-none text-white fw-light">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="d-flex justify-content-evenly gap-3">
+        <a href=""><img src="./images/icon-facebook.svg" alt="facebook icon"></a>
+        <a href=""><img src="./images/icon-twitter.svg" alt="twitter icon"></a>
+        <a href=""><img src="./images/icon-pinterest.svg" alt="pinterest icon"></a>
+        <a href=""><img src="./images/icon-instagram.svg" alt="instagram icon"></a>
+      </div>
+    </div>
+
+    <div class="text-light text-center pb-3">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge"
+        class="text-decoration-none custom-link-color">Frontend Mentor</a>.
+      Coded by <a href="https://github.com/Henshaw-knight" class="text-decoration-none custom-link-color">Henshaw J.
+        Essien</a>.
+    </div>
+
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="./script.js"></script>
+  </script>
+</body>
+
+</html>

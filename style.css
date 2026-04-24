@@ -1,0 +1,156 @@
+
+.custom-nav-bg {
+    background-color: #3A3053;
+    color: white !important;
+}
+
+.custom-text-color {
+    color: #6c757d;
+}
+
+.custom-btn-bg {
+    background-color: #2BD1CD !important;
+}
+
+.custom-section-bg {
+    background-color: #F0F1F6;
+}
+
+.custom-font-weight {
+    font-weight: 500 !important;
+}
+
+.custom-icon-bg {
+    background-color: #3A3054;
+}
+
+.custom-icon-position {
+    top: -50px;
+    left: 20px
+}
+
+.custom-section-position {
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.custom-result-position {
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.custom-link-color {
+    color: #2BD1CD;
+}
+
+.custom-card-margin-1 {
+    margin-top: 100px !important;
+}
+
+.custom-card-margin-2 {
+    margin-top: 220px !important;
+}
+
+.description {
+    max-width: 500px;
+}
+
+.overflow-x-hidden {
+    overflow-x: hidden;
+}
+
+.custom-margin {
+    margin-top: 150px;
+}
+
+.custom-width {
+    width: 100%;
+}
+
+.shorten-area-img {
+    background-image: url('./images/bg-shorten-desktop.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #3A3053;
+}
+
+.boost-area-img {
+    background-image: url('./images/bg-boost-desktop.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #3A3053;
+    background-position: top;
+}
+
+.form-width {
+    width: 80%;
+}
+
+.advanced-stats {
+    max-width: 380px;
+    margin: auto;
+    padding-top: 150px;
+}
+
+.icon {
+    filter: brightness(0) invert(1);
+}
+
+.footer-container {
+    flex-direction: row;
+}
+
+
+@media (min-width: 768px) {
+    .custom-nav-bg {
+        background-color: transparent;
+    }
+
+    .custom-width {
+        width: 25%;
+    }
+}
+
+@media(max-width: 768px) {
+    .description {
+        max-width: 100%;
+    }
+
+    .custom-img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .custom-text-colour {
+        color: white !important;
+        font-weight: 400;
+    }
+
+    .first-card {
+        margin-top: 70px !important;
+    }
+
+    .custom-card-margin-2 {
+    margin-top: 100px !important;
+}
+
+.shorten-area-img {
+    background-image: url('./images/bg-shorten-mobile.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #3A3053;
+}
+
+.advanced-stats {
+    padding-top: 200px;
+}
+
+.footer-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+}
